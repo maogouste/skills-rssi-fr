@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contrôler un livrable"
+  short_description: "Chercher les erreurs et bloquer les sorties fragiles"
+  default_prompt: "Utilise $controler-livrable pour contrôler ce livrable avant toute remise."

@@ -1,0 +1,33 @@
+name: Validation du pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validation structurelle
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Valider la structure du pack
+        run: python3 scripts/validate_pack.py
+
+      - name: Vérifier que l'archive se construit
+        run: python3 scripts/build_release.py --dry-run
+
+      - name: Rappel — les évaluations comportementales sont manuelles
+        run: |
+          echo "Ce job ne teste que la structure."
+          echo "Les scénarios de evals/scenarios.md se passent à la main,"
+          echo "avec un agent, et leurs résultats sont publiés dans evals/."

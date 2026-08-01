@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cartographier les actifs"
+  short_description: "Inventorier et coter les actifs du périmètre"
+  default_prompt: "Utilise $cartographier-actifs pour construire le registre des actifs à partir des documents fournis."

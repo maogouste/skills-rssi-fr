@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyser les risques (EBIOS RM)"
+  short_description: "Dérouler les ateliers EBIOS Risk Manager"
+  default_prompt: "Utilise $analyser-risques-ebios pour conduire l'analyse de risques sur ce périmètre."

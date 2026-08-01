@@ -1,0 +1,4 @@
+interface:
+  display_name: "Évaluer la conformité"
+  short_description: "Mesurer les écarts sur sources officielles ouvertes"
+  default_prompt: "Utilise $evaluer-conformite pour mesurer les écarts de conformité avec des sources officielles vérifiables."

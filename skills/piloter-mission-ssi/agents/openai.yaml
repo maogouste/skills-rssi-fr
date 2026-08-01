@@ -1,0 +1,4 @@
+interface:
+  display_name: "Piloter une mission SSI"
+  short_description: "Orchestrer une mission de RSSI et ses artefacts"
+  default_prompt: "Utilise $piloter-mission-ssi pour organiser cette mission et produire les artefacts traçables."
