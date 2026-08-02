@@ -1,6 +1,6 @@
 ---
 name: cartographier-actifs
-description: Construire un registre d'actifs traçable à partir de documents d'une organisation (CMDB, schémas, contrats, PSSI, comptes rendus), avec criticité et sensibilité cotées et justifiées. Utiliser avant toute analyse de risques, tout audit ou toute homologation, ou lorsqu'une cartographie existante doit être reprise, complétée ou confrontée au terrain.
+description: Construire un registre d'actifs traçable à partir de documents d'une organisation (CMDB, schémas, contrats, PSSI, comptes rendus), avec criticité et sensibilité cotées et justifiées. Utiliser avant toute analyse de risques, tout audit ou toute homologation, ou lorsqu'une cartographie existante doit être reprise, complétée ou confrontée au terrain. Ne pas utiliser pour coter les risques eux-mêmes : cette skill produit le registre d'actifs qui alimente `analyser-risques-ebios`.
 ---
 
 # Cartographier les actifs

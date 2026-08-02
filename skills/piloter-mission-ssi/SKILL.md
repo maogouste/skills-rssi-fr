@@ -1,6 +1,6 @@
 ---
 name: piloter-mission-ssi
-description: Orchestrer une mission de RSSI à partir de documents fournis par une organisation, depuis le cadrage jusqu'au contrôle d'un livrable. Utiliser pour une prise de poste RSSI, un état des lieux SSI, une préparation d'audit ou de certification, une analyse de risques, une mise en conformité NIS2 ou RGPD, ou tout travail mobilisant plusieurs skills du pack.
+description: Utiliser pour orchestrer une mission de RSSI de bout en bout à partir de documents fournis par une organisation, du cadrage au contrôle du livrable. Utiliser notamment pour une prise de poste RSSI ou un état des lieux SSI. Point d'entrée du pack : ouvrir cette skill en premier sur une mission complète, elle oriente ensuite vers les skills spécialisées. Pour une tâche isolée — cartographie d'actifs, analyse de risques, écart de conformité, relecture de livrable — aller directement à la skill concernée.
 ---
 
 # Piloter une mission SSI
@@ -20,6 +20,8 @@ Lire [references/orchestration.md](references/orchestration.md) avant tout trait
 5. Ne jamais présenter le pack comme garantissant la conformité, la sécurité ou l'homologation de l'organisation.
 
 ## Routage
+
+Cette skill décrit les étapes d'une mission complète. **Chaque étape est facultative si les données correspondantes sont déjà collectées et validées** : ne pas refaire une cartographie fournie et à jour, ne pas reprendre une analyse de risques que le commanditaire considère comme acquise. Vérifier l'état de chaque entrant avant de lancer l'étape qui le produit.
 
 Ordre par défaut lorsqu'une mission part de zéro :
 

@@ -1,6 +1,6 @@
 ---
 name: evaluer-conformite
-description: Mesurer les écarts d'une organisation face à un référentiel de sécurité (NIS2, RGPD, ISO 27001, RGS, DORA, guides ANSSI) en n'utilisant que des sources officielles effectivement ouvertes, et produire un rapport d'écart traçable. Utiliser pour un état des lieux réglementaire, une préparation de certification ou d'homologation, une revue de déclaration d'applicabilité ou une demande de la tutelle.
+description: Mesurer les écarts d'une organisation face à un référentiel de sécurité (NIS2, RGPD, ISO 27001, RGS, DORA, guides ANSSI) en n'utilisant que des sources officielles effectivement ouvertes, et produire un rapport d'écart traçable. Utiliser pour un état des lieux réglementaire, une préparation de certification ou d'homologation, une revue de déclaration d'applicabilité ou une demande de la tutelle. Mesure un écart à un texte, pas un niveau de risque : pour coter des risques, utiliser `analyser-risques-ebios`.
 ---
 
 # Évaluer la conformité

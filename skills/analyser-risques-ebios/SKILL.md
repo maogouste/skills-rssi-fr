@@ -1,6 +1,6 @@
 ---
 name: analyser-risques-ebios
-description: Conduire une analyse de risques selon la méthode EBIOS Risk Manager de l'ANSSI, des valeurs métier jusqu'au plan de traitement, en conservant les incertitudes de cotation. Utiliser pour une analyse de risques initiale ou révisée, un dossier d'homologation, une préparation de certification, ou lorsqu'un registre de risques existant doit être repris ou contesté.
+description: Conduire une analyse de risques selon la méthode EBIOS Risk Manager de l'ANSSI, des valeurs métier jusqu'au plan de traitement, en conservant les incertitudes de cotation. Utiliser pour une analyse de risques initiale ou révisée, un dossier d'homologation, une préparation de certification, ou lorsqu'un registre de risques existant doit être repris ou contesté. Suppose un registre d'actifs disponible : à défaut, commencer par `cartographier-actifs`.
 ---
 
 # Analyser les risques (EBIOS Risk Manager)

@@ -1,6 +1,6 @@
 ---
 name: controler-livrable
-description: Contrôler un livrable SSI avant remise, présentation en comité ou envoi, en cherchant activement ses erreurs, ses affirmations non sourcées et ses conclusions prématurées, puis bloquer les sorties fragiles. Utiliser avant toute diffusion d'un rapport, d'une analyse de risques, d'un dossier d'homologation, d'une note à la direction ou d'une réponse à une tutelle.
+description: Contrôler un livrable SSI avant remise, présentation en comité ou envoi, en cherchant activement ses erreurs, ses affirmations non sourcées et ses conclusions prématurées, puis bloquer les sorties fragiles. Utiliser avant toute diffusion d'un rapport, d'une analyse de risques, d'un dossier d'homologation, d'une note à la direction ou d'une réponse à une tutelle. Relit un livrable déjà rédigé : ne l'utilise pas pour le produire, c'est le rôle des skills de production.
 ---
 
 # Contrôler un livrable
