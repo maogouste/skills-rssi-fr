@@ -1,6 +1,6 @@
 ---
 name: piloter-mission-ssi
-description: Utiliser pour orchestrer une mission de RSSI de bout en bout à partir de documents fournis par une organisation, du cadrage au contrôle du livrable. Utiliser notamment pour une prise de poste RSSI ou un état des lieux SSI. Point d'entrée du pack : ouvrir cette skill en premier sur une mission complète, elle oriente ensuite vers les skills spécialisées. Pour une tâche isolée — cartographie d'actifs, analyse de risques, écart de conformité, relecture de livrable — aller directement à la skill concernée.
+description: Orchestrer une mission de RSSI de bout en bout à partir de documents fournis par une organisation, du cadrage au contrôle du livrable. Utiliser notamment pour une prise de poste RSSI ou un état des lieux SSI ; point d'entrée du pack, à ouvrir en premier sur une mission complète, elle oriente ensuite vers les skills spécialisées. Pour une tâche isolée — cartographie d'actifs, analyse de risques, écart de conformité, relecture de livrable — aller directement à la skill concernée.
 ---
 
 # Piloter une mission SSI
