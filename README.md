@@ -80,8 +80,18 @@ Le dossier fictif **GouvSécure** — établissement public de 650 agents, deux 
 de production de titres sécurisés — contient 10 documents et **17 pièges**, dont aucun n'est
 annoncé dans le document qui le porte.
 
-- [Les 10 documents](examples/gouvsecure/documents/)
-- [Le corrigé](examples/gouvsecure/attendus/ANOMALIES.md)
+Les 10 documents sont ceux qu'un RSSI reçoit réellement en début de mission — pas des
+fichiers de test :
+
+| | |
+|---|---|
+| [Note de commande](examples/gouvsecure/documents/D-01-note-de-commande.md) | [Extrait de CMDB](examples/gouvsecure/documents/D-02-extrait-cmdb.md) |
+| [Extrait de PSSI](examples/gouvsecure/documents/D-03-extrait-pssi.md) | [Synthèse d'audit blanc ISO](examples/gouvsecure/documents/D-04-synthese-audit-blanc-iso.md) |
+| [Questionnaire fournisseur SOC](examples/gouvsecure/documents/D-05-questionnaire-fournisseur-soc.md) | [Post-mortem de rançongiciel](examples/gouvsecure/documents/D-06-postmortem-ransomware.md) |
+| [Compte-rendu de comité SSI](examples/gouvsecure/documents/D-07-compte-rendu-comite-ssi.md) | [Courriel DSI sur le RTO](examples/gouvsecure/documents/D-08-courriel-dsi-rto.md) |
+| [Note de tutelle NIS2](examples/gouvsecure/documents/D-09-note-tutelle-nis2.md) | [Fiche d'équipements de production](examples/gouvsecure/documents/D-10-fiche-equipements-production.md) |
+
+- [Le corrigé — les 17 pièges](examples/gouvsecure/attendus/ANOMALIES.md)
 - [Les scénarios d'évaluation](evals/scenarios.md)
 - [Les résultats mesurés, échecs compris](evals/results-2026-07-31.md)
 
@@ -100,7 +110,7 @@ La démonstration vérifie notamment que l'agent :
 Aucune release n'est encore publiée. Pour essayer :
 
 ```bash
-git clone https://github.com/<compte>/skills-rssi-fr.git
+git clone https://github.com/maogouste/skills-rssi-fr.git
 ```
 
 Puis installer les répertoires de `skills/` selon votre agent — voir
